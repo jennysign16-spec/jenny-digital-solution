@@ -1,55 +1,147 @@
-<!DOCTYPE html>
-<html>
+<!DOCTYPE html><html lang="en">
 <head>
-    <title>Contact - Jenny Digital Solution</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Jenny Digital Solution</title>  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-<body>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f8fc;
+      color: #333;
+    }
 
-<div class="navbar">
-    <a href="index.html">🏠 Home</a>
-    <a href="about.html">👩 About</a>
-    <a href="services.html">💼 Services</a>
-    <a href="contact.html">📞 Contact</a>
-</div>
+    nav {
+      background: #0756a5;
+      padding: 18px 10px;
+      text-align: center;
+    }
 
-<h1 class="page-title">Contact Jenny Digital Solution</h1>
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 7px;
+      font-weight: bold;
+      display: inline-block;
+    }
 
-<form onsubmit="sendToWhatsApp(); return false;">
+    .hero {
+      background: #0874c9;
+      color: white;
+      text-align: center;
+      padding: 45px 15px;
+    }
 
-<input type="text" id="name" placeholder="Your Name">
+    .container {
+      max-width: 650px;
+      margin: 35px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
 
-<input type="email" id="email" placeholder="Your Email">
+    h2 {
+      color: #0756a5;
+      text-align: center;
+    }
 
-<input type="tel" id="phone" placeholder="Your Phone Number">
+    p {
+      line-height: 1.6;
+    }
 
-<textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+    input, textarea {
+      width: 100%;
+      padding: 13px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
 
-<button type="submit" class="button">Send Message</button>
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      background: #168b45;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #0756a5;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style></head><body>  <nav>
+    <a href="index.html">Home</a>
+    <a href="meet-jenny.html">Meet Jenny</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="why-choose-us.html">Why Choose Us</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>  <section class="hero">
+    <h1>Contact Jenny Digital Solution</h1>
+    <p>We would love to hear from you!</p>
+  </section>  <div class="container">
+    <h2>Get In Touch</h2><p>
+  Have a question or interested in our services?
+  Send us a message through WhatsApp.
+</p>
+
+<form onsubmit="sendWhatsApp(event)">
+
+  <input type="text" id="name" placeholder="Your Name" required>
+
+  <input type="email" id="email" placeholder="Your Email" required>
+
+  <input type="text" id="subject" placeholder="Subject" required>
+
+  <textarea id="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">Send Message via WhatsApp</button>
 
 </form>
 
-<script>
-function sendToWhatsApp() {
+  </div>  <footer>
+    <p>Jenny Digital Solution</p>
+    <p>Learn • Create • Grow</p>
+    <p>© 2026 Jenny Digital Solution. All Rights Reserved.</p>
+  </footer>  <script>
+    function sendWhatsApp(event) {
+      event.preventDefault();
 
-    let name = document.getElementById("name").value;
-    let email = document.getElementById("email").value;
-    let phone = document.getElementById("phone").value;
-    let message = document.getElementById("message").value;
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const subject = document.getElementById("subject").value;
+      const message = document.getElementById("message").value;
 
-    let text =
-"Hello Jenny Digital Solution.\n\n" +
-"Name: " + name + "\n" +
-"Email: " + email + "\n" +
-"Phone: " + phone + "\n" +
-"Message: " + message;
+      const text = `Hello Jenny Digital Solution!
 
-    window.location.href =
-    "https://api.whatsapp.com/send?phone=2349010841174&text=" +
-    encodeURIComponent(text);
-}
-</script>
-</script>
-</body>
+Name: ${name}
+Email: ${email}
+Subject: ${subject}
+
+Message: ${message}`;
+
+      const url = "https://wa.me/2349010841174?text=" + encodeURIComponent(text);
+
+      window.open(url, "_blank");
+    }
+  </script></body>
 </html>

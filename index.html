@@ -1,397 +1,305 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jenny Digital Solution - Professional Digital Services for Individuals, Businesses, Schools and Organizations.">
-<meta name="keywords" content="CV Writing, Graphic Design, Website Design, AI Training, Digital Marketing, Branding">
-<meta name="author" content="Jenny Digital Solution">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Jenny Digital Solution</title>
+    <title>Jenny Digital Solution | Learn • Create • Grow</title>
 
-<link rel="stylesheet" href="style.css">
+    <meta name="description" content="Jenny Digital Solution helps individuals, students, teachers and businesses grow through digital skills, AI training, website design and branding.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0A66C2;
+            padding: 15px;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: #eaf4ff;
+        }
+
+        .hero img {
+            width: 110px;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            color: #0A66C2;
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 30px;
+            background: #0A66C2;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #084d96;
+        }
+
+        .welcome {
+            padding: 55px 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .welcome h2,
+        .services h2 {
+            color: #0A66C2;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .welcome p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        .services {
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #0A66C2;
+            margin-bottom: 10px;
+        }
+
+        .more {
+            text-align: center;
+            padding: 45px 20px;
+            background: #eaf4ff;
+        }
+
+        .more h2 {
+            color: #0A66C2;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #0A66C2;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        @media(max-width: 600px) {
+            .navbar {
+                gap: 12px;
+            }
+
+            .navbar a {
+                font-size: 13px;
+            }
+
+            .hero {
+                padding: 45px 15px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .hero h2 {
+                font-size: 21px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .welcome h2,
+            .services h2 {
+                font-size: 25px;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- Navigation -->
 <header>
-<div class="logo">
-    <img src="logo.png" alt="Jenny Digital Solution Logo">
-    <h2>Jenny Digital Solution</h2>
-</div>
-
-<ul class="nav-links">
-
-<li><a href="#home">Home</a></li>
-
-<li><a href="#about">About</a></li>
-
-<li><a href="#services">Services</a></li>
-
-<li><a href="#portfolio">Portfolio</a></li>
-
-<li><a href="#contact">Contact</a></li>
-
-</ul>
-
-<div class="menu-btn">
-<i class="fas fa-bars"></i>
-</div>
-
-</nav>
-</div>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="meet-jenny.html">Meet Jenny</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="why-choose-us.html">Why Choose Us</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 </header>
 
-<!-- Hero Section -->
+<section class="hero">
 
-<section class="hero" id="home">
+    <img src="logo.png" alt="Jenny Digital Solution Logo">
 
-<div class="container hero-content">
+    <h1>Jenny Digital Solution</h1>
 
-<div class="hero-text">
-
-<h1>Helping Businesses Grow Through Digital Solutions</h1>
-
-<p>
-Professional Digital Services for Businesses,
-Schools, Teachers, Students and Entrepreneurs.
-</p>
-
-<a href="#services" class="btn">Explore Services</a>
-
-<a href="https://wa.me/2349010841174" class="btn2">
-Chat on WhatsApp
-</a>
-
-</div>
-
-<section class="about-jenny">
-    <h2>Meet Jenny</h2>
-
-    <img src="Jenny 1.png" alt="Jenny"
-    style="width:180px;height:180px;border-radius:50%;display:block;margin:20px auto;object-fit:cover;">
+    <h2>Learn • Create • Grow</h2>
 
     <p>
-        Hi, I'm <strong>Jenny</strong>, the founder of Jenny Digital Solution.
-        I help teachers, students, job seekers, and business owners grow through AI Training, Website Design, CV Writing, and Business Branding.
-
-        My mission is to provide practical digital solutions that help people and businesses succeed.
+        Empowering individuals, students, teachers and businesses
+        through digital knowledge, creativity and practical skills.
     </p>
-    
-</section>
 
-</div>
+    <a href="services.html" class="btn">Explore Our Services</a>
 
 </section>
 
-<!-- About -->
+<section class="welcome">
 
-<section id="about" class="about">
+    <h2>Welcome to Jenny Digital Solution</h2>
 
-<div class="container">
-
-<h2 class="section-title">About Us</h2>
-
-<p>
-
-Jenny Digital Solution is committed to helping individuals and businesses succeed through innovative digital services.
-
-We provide professional branding, website development, AI training, CV writing, graphic design, digital marketing and business support that helps our clients stand out.
-
-Our mission is to make technology simple, affordable and effective.
-
-</p>
-
-</div>
+    <p>
+        We believe that knowledge creates opportunities.
+        Our goal is to make digital skills, technology and
+        creative solutions accessible to people who want to
+        learn, develop and grow.
+    </p>
 
 </section>
 
-<!-- Services -->
+<section class="services">
 
-<section id="services" class="services">
+    <h2>What We Do</h2>
 
-<div class="container">
+    <div class="cards">
 
-<h2 class="section-title">Our Services</h2>
+        <div class="card">
+            <h3>AI Training</h3>
+            <p>Learn how to use artificial intelligence to improve your work and creativity.</p>
+        </div>
 
-<div class="service-grid">
+        <div class="card">
+            <h3>Website Design</h3>
+            <p>Professional website solutions for individuals and businesses.</p>
+        </div>
 
-<div class="card">
+        <div class="card">
+            <h3>CV Writing</h3>
+            <p>Professional CV writing and career support.</p>
+        </div>
 
-<i class="fas fa-laptop-code"></i>
+        <div class="card">
+            <h3>Business Branding</h3>
+            <p>Creative branding and promotional designs for businesses.</p>
+        </div>
 
-<h3>Website Design</h3>
+        <div class="card">
+            <h3>Digital Skills Training</h3>
+            <p>Practical digital skills for beginners and growing professionals.</p>
+        </div>
 
-<p>
-Modern responsive websites that help businesses grow online.
-</p>
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>Learn strategies for promoting businesses online.</p>
+        </div>
 
-</div>
-
-<div class="card">
-
-<i class="fas fa-palette"></i>
-
-<h3>Graphic Design</h3>
-
-<p>
-Professional flyers, logos, business cards and branding materials.
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-file-alt"></i>
-
-<h3>CV Writing</h3>
-
-<p>
-Professional CVs that increase your chances of getting interviews.
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-robot"></i>
-
-<h3>AI Training</h3>
-
-<p>
-Learn how to use AI tools for business, work and income generation.
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-bullhorn"></i>
-
-<h3>Digital Marketing</h3>
-
-<p>
-Promote your business and reach more customers online.
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-briefcase"></i>
-
-<h3>Business Branding</h3>
-
-<p>
-Create a strong business identity that attracts customers.
-</p>
-
-</div>
-
-</div>
-
-</div>
+    </div>
 
 </section>
 
-<!-- Why Choose Us -->
+<section class="more">
 
-<section class="why">
+    <h2>Ready to Learn, Create and Grow?</h2>
 
-<div class="container">
+    <p>Discover what Jenny Digital Solution can help you achieve.</p>
 
-<h2 class="section-title">
-
-Why Choose Jenny Digital Solution?
-
-</h2>
-
-<div class="why-grid">
-
-<div>
-
-<h3>Professional</h3>
-
-<p>We deliver quality services with excellence.</p>
-
-</div>
-
-    
-<div>
-
-<h3>Affordable</h3>
-
-<p>Quality digital services at reasonable prices.</p>
-
-</div>
-
-    
-<div>
-
-<h3>Reliable</h3>
-
-<p>Customer satisfaction is our priority.</p>
-
-</div>
-
-    
-<div>
-
-<h3>Fast Delivery</h3>
-
-<p>Projects completed within agreed deadlines.</p>
-
-</div>
-
-</div>
-
-</div>
+    <a href="contact.html" class="btn">Get in Touch</a>
 
 </section>
-
-<!-- Portfolio -->
-
-<section class="portfolio" id="portfolio">
-
-<div class="container">
-
-<h2 class="section-title">
-
-Our Portfolio
-
-</h2>
-
-<div class="portfolio-grid">
-
-<div class="portfolio-card">
-Website Projects
-</div>
-
-<div class="portfolio-card">
-Brand Identity
-</div>
-
-<div class="portfolio-card">
-Professional Flyers
-</div>
-
-<div class="portfolio-card">
-AI Training
-</div>
-
-<div class="portfolio-card">
-CV Projects
-</div>
-
-<div class="portfolio-card">
-Social Media Branding
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- Testimonials -->
-
-<section class="testimonials">
-
-<div class="container">
-
-<h2 class="section-title">
-
-Testimonials
-
-</h2>
-
-<div class="testimonial">
-
-<p>
-
-"Jenny Digital Solution transformed my business branding. Highly recommended!"
-
-</p>
-
-<h4>- Happy Client</h4>
-
-</div>
-
-<div class="testimonial">
-
-<p>
-
-"My CV got me multiple interview invitations."
-
-</p>
-
-<h4>- Job Seeker</h4>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- Contact -->
-
-<section id="contact" class="contact">
-
-<div class="container">
-
-<h2 class="section-title">
-
-Contact Us
-
-</h2>
-
-<p>
-
-📞 Phone: 09010841174
-
-</p>
-
-<p>
-
-📧 Email: jennysign16@email.com
-
-</p>
-
-<p>
-
-📍 Nigeria
-
-</p>
-
-
-
-</section>
-
-<!-- Footer -->
 
 <footer>
 
-<div class="container">
+    <h3>Jenny Digital Solution</h3>
 
-<p>
+    <p>Learn • Create • Grow</p>
 
-© 2026 Jenny Digital Solution.
-All Rights Reserved.
+    <br>
 
-</p>
-
-</div>
+    <p>© 2026 Jenny Digital Solution. All Rights Reserved.</p>
 
 </footer>
 
-<script src="script.js"></script>
-
 </body>
-</html>           
+</html>
